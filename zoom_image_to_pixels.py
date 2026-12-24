@@ -2,7 +2,7 @@ import cv2
 import cvzoomwindow
 
 
-FILENAME = ''
+FILENAME = 'iphone_as_upper_camera_position_all_objects.JPG'
 def main() -> None:
     input_frame = cv2.imread(FILENAME)
     zw = cvzoomwindow.CvZoomWindow("Zoomable to pixels input frame")
